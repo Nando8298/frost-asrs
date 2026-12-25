@@ -10,7 +10,7 @@ Development Log
 
 
 
-\# Development Log
+&#x20;Development Log
 
 
 
@@ -59,4 +59,36 @@ For now, I will focus on figuring out the mechanical design,
 particularly how the vertical lift and horizontal fork
 
 movement will work together.
+
+
+
+\## Entry 02 - Initial CAD Design
+
+25 December 2026
+
+
+
+I created a preliminary CAD model consisting of a base,
+
+upper chassis, cover plate and wheel.
+
+
+
+The purpose of this design was to explore the robot's
+
+overall geometry and component arrangement.
+
+
+
+Mechanical calculations, load capacity, stability and
+
+the lifting mechanisms have not yet been evaluated.
+
+The dimensions are subject to change.
+
+
+
+!\[Initial CAD model](../images/forklift-v1.png)
+
+
 
